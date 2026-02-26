@@ -7,7 +7,7 @@ export const connectDB = async () => {
     console.log(`Attempting to connect to MONGODB...`);
 
     const conn = await mongoose.connect(
-      `mongodb+srv://root:sahil@cluster0.16pwqrk.mongodb.net/SDAC_BLOG_APP`,
+      `mongodb+srv://userName:passWord@cluster0.16pwqrk.mongodb.net/SDAC_BLOG_APP`,
     );
 
     console.log(`MongoDB SUCCESSFULLY connected!!!`);
